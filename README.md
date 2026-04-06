@@ -38,10 +38,6 @@ pip install -r requirements.txt
 
 ### 2. Train (Google Colab recommended)
 
-Open the notebook in Colab:
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/potato-disease-classifier/blob/main/PDC-v1_2_fixed.ipynb)
-
 The notebook will:
 - Download and filter the PlantVillage dataset automatically
 - Train the CNN (or reload a saved model if one exists)
